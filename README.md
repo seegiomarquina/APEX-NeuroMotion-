@@ -543,4 +543,3 @@ Research Interests:
 
 ---
 
-*APEX NeuroMotion AI — Exploring the intersection of perception, prediction and autonomous decision intelligence.*
